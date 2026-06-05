@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "manager",
+      "email": "manager@test.com",
+      "password": 12345,
+      "role": "manager"
+    },
+    {
+      "id": "2",
+      "name": "collaborator",
+      "email": "user@test.com",
+      "password": 12345,
+      "role": "collaborator"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "name": "Website Redising",
+      "description": "Corporate website redisign",
+      "status": "Pending",
+      "assignedTo": 2
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
